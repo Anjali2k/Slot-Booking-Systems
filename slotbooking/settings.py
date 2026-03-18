@@ -145,3 +145,6 @@ USE_TZ = True
 TIME_ZONE = 'Asia/Kolkata'
 
 LOGIN_REDIRECT_URL = '/home/'
+
+
+ALLOWED_HOSTS = ['slot-booking-systems.onrender.com', 'localhost', '127.0.0.1']
